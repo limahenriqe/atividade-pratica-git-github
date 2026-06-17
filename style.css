@@ -58,6 +58,9 @@ button:hover {
 }
 
 /* DESENVOLVEDOR A: ADICIONE O ESTILO DE FOCO DO EMAIL ABAIXO */
-
+#email:focus {
+    border-color: blue;
+    outline: line;
+}
 
 /* DESENVOLVEDOR B: ADICIONE A CLASSE DE ERRO DA SENHA ABAIXO */

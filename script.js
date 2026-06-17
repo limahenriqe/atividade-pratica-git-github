@@ -5,13 +5,13 @@ document.getElementById('formCadastro').addEventListener('submit', function(even
     const mensagemDiv = document.getElementById('mensagem');
 
     // DESENVOLVEDOR A: CAPTURE O VALOR DO INPUT DE EMAIL AQUI
-
+    const email = document.getElementById('email').value;
 
     // DESENVOLVEDOR B: CAPTURE O VALOR DA SENHA E FAÇA A VALIDAÇÃO DE TAMANHO AQUI
 
 
     // LÓGICA DE EXIBIÇÃO
     // Ambos os alunos precisarão ajustar esta mensagem conforme suas respectivas tarefas
-    mensagemDiv.innerText = `Usuário ${nome} cadastrado com sucesso!`;
+    mensagemDiv.innerText = `Usuário ${nome} com o email ${email} cadastrado com sucesso!`;
     mensagemDiv.style.color = "green";
 });
