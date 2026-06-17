@@ -8,7 +8,15 @@ document.getElementById('formCadastro').addEventListener('submit', function(even
 
 
     // DESENVOLVEDOR B: CAPTURE O VALOR DA SENHA E FAÇA A VALIDAÇÃO DE TAMANHO AQUI
+    const senha = document.getElementById('senha').value;
+    const senhaInput = document.getElementById('senha');
 
+    if (senha.length < 6) {
+        senhaInput.classList.add('erro');
+        mensagemDiv.innerText = "A senha deve ter pelo menos 6 caracteres.";
+        mensagemDiv.style.color = "red";
+        return;
+    }
 
     // LÓGICA DE EXIBIÇÃO
     // Ambos os alunos precisarão ajustar esta mensagem conforme suas respectivas tarefas
